@@ -2,6 +2,62 @@
 
 Every Cubric Studio release, newest first.
 
+## Cubric Studio v2.2.14 (2026-12-06)
+
+### Changelog
+
+Video Edit swaps several people at once, a Kandinsky upscaler and PiD 1.5, slimmer H3 Low models, faster many-picture edits, and stuttering clips smoothed before a video Flow runs.
+
+#### Important
+
+- **The run button says Generate, and the panel Q opens says Queue.** Both used to say Cue. A Flow's run button is a play icon.
+- **Language Models is simple by default:** every job uses our recommended model. Turn on Advanced Mode to pick your own; if you already had, it starts on.
+- **Connect an agent moves from Settings to Remote.**
+- **Cosmo's chat header is icons now,** and Start over asks before it clears the chat.
+- **Character sheets keep the head on by default.** Turn on Remove head for the headless version.
+- **A long Video Edit leaves one video on its card.** Stopping leaves nothing behind; a failure keeps the film so far.
+
+#### What's new
+
+- **Video Edit swaps several people at once.** Write "both men" in Which characters and each becomes the person in your picture. Give it up to four pictures, one per person, and say in More details who replaces whom.
+- **Kandinsky Upscaler: a faithful way to enlarge a picture.** 2x or 4x, sharper and close to the original, on your own graphics card.
+- **NVIDIA PiD Upscaler moves to PiD 1.5 for Flux and Qwen-Image pictures:** sharper faces, no square of noise in a corner, no blue tint on Qwen-Image. Smaller download, offered in Model Library.
+- **MiniMax H3 Low, H3 Reference Low and Singularity H3 Low run on a slimmed-down H3:** 10 to 20 % faster, 2 to 4 GB less memory, same look. New downloads in Model Library. They also get the Turbo button, on by default.
+- **Edits and videos with many reference pictures run faster** on FLUX.3 Klein, Qwen-Image 2.1, H3 and P-H3: plain backdrops and still areas are skipped. An 8-picture Qwen-Image edit goes from about 170 to 70 seconds. A new "Prune references" switch in the cog turns it off if a person comes out looking different.
+- **Video Flows smooth a stuttering clip first.** A screen recording or phone clip that repeats or drops frames is repaired before the Flow runs, and shows as its own row in the queue.
+- **LM Studio joins Connect an agent,** so a model you chat with in LM Studio can make pictures and videos in the app.
+- **Dictation fixes its own grammar** before the words land in the prompt box or Cosmo's chat.
+- **Cosmo on Ollama: pick how much of the chat he keeps** (64K, 128K or 256K) in Remote.
+- **Cosmo and your own agent can set the upscalers' settings** (4x, Creativity, PiD's size and look) when you ask.
+- **Cosmo's cloud chats cost about half as much** once he has picked a model.
+- **The Library size slider goes up to one card per row,** and each step means the same for every picture shape.
+- **A video card's info shows how long the clip is.**
+- **Every section in Settings and Remote folds** when you click its title.
+
+#### Fixes
+
+- **MiniMax H3 with Turbo off: no more orange sparks round lights, flicker or falling specks.** That pass takes a little longer now.
+- **A person no longer changes partway through a long Image to Video clip** on H3 Reference or Singularity H3.
+- **A long Video Edit no longer repeats a second and a half** where its second piece starts.
+- **A Qwen-Image 2.1 edit with many pictures no longer freezes the engine** at "Model Initializing".
+- **Qwen Edit's Control no longer fails with "Mask dimensions do not match"** when a mask is painted.
+- **Chroma Flash and Chroma Hyper image to image no longer zoom in** on a big picture.
+- **Compare lines up two upscales of the same picture,** without a gap or a jump in size at the bar.
+- **On a video card, every mode in the prompt box can be picked** again, Upscale included.
+- **An engine crash while a video model loads no longer shortens its length limit.**
+- **Cosmo waits for you after you press Stop,** and no longer answers with a jumble of code.
+- **Asking Cosmo for a more real-life picture keeps your model** instead of switching to Chroma Flash.
+- **Cosmo on a model on your own PC gets the graphics card to himself** while he plans.
+- **Your own AI agent sees the whole of a busy shot,** not mostly its first flash.
+- **A project dropped as a .zip says to unzip it first** instead of vanishing.
+
+#### Breaking Changes
+
+None
+
+#### ComfyUI Engine
+
+ComfyUI is unchanged. The first-party node pack moves to bec8713 (the frame-rate repair keeps cuts), and the Kandinsky upscaler node joins.
 ## Cubric Studio v2.2.13 (2026-11-28)
 
 ### Changelog
