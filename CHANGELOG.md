@@ -2,6 +2,91 @@
 
 Every Cubric Studio release, newest first.
 
+## Cubric Studio v2.2.15 (2026-12-16)
+
+### Changelog
+
+Six new languages, cards you can export and share, a card's versions in the Gallery, Flow results that add to your card, an Audio tool, Loop for H3 and LTX 2.5, and clean joins in long Video Edits.
+
+#### Important
+
+- **LoRA & Upscale is now called Model Settings.** Same panel, new name.
+- **Flows that edit or enhance add their result to your card** as its next version, instead of making a new card. Outpaint and Draw It In move under Edit.
+- **Deleted cards go to the Recycle Bin as card files** you can drop back on a gallery. Turn it off in Settings, App Behavior.
+- **Deleting a card's first entry keeps the card.** Only deleting its last entries removes it, after asking.
+- **Reuse Prompt always uses the version on show.** The Original / Current choice is gone.
+- **One reference tag on every model:** @IMG1, @VID1, @AUD1. The app turns it into each model's own wording, so a prompt survives a model switch.
+- **An upscale's size moved from the cog to the Size button.**
+- **LTX 2.5 starts with Turbo on,** which keeps talking mouths clean. Turn it off if fine textures shimmer.
+- **LTX no longer offers Reference to Video.** Use MiniMax H3 Reference, which keeps every face.
+- **FLUX 2 Dev (Cloud) is gone:** DeepInfra retires it on 31 January 2027. FLUX.2 Klein 9B (Cloud) replaces it.
+- **H3 Fast Motion is hidden where it changes nothing** (2K in 1:1, 9:16 and 16:9).
+
+#### What's new
+
+- **Cubric Studio speaks Slovak, Czech, Polish, Ukrainian, Russian and Greek.** Pick one in Settings. About 500 more lines are translated in the other languages.
+- **Export cards to share them.** Export card(s) packs a card's history, prompts and reference pictures into one .cs_card file; drop it on any gallery to bring it in.
+- **Drag a card onto another card to add it as a version,** so several angles of one shot live in one card.
+- **Step through a card's versions** with the arrows on hover, in the Gallery and in Choose media.
+- **Do the next edit on a Flow's result.** Use as input puts the result back into the Flow, and each round becomes the card's next version.
+- **Play a video Flow's Compare with the player's bar** under it, or click the picture to play and pause.
+- **An Audio tool for video.** Under Enhance, a Volume fader up to +24 dB that you hear while you drag. Only the sound is saved anew.
+- **Loop for MiniMax H3 and LTX 2.5:** the clip comes out as a seamless loop.
+- **Extract Normals** from a picture or a clip by right-click, to relight it in other tools.
+- **Cloud edits respect the mask:** only the masked area goes to the cloud model.
+- **Brushes you can see:** Paint Comp gets all ten brush types, the brush list shows each stroke, and the cursor shows the brush's shape.
+- **Hide the mask with one click** from the brush button beside Compare.
+- **Add cards to a stack, or merge stacks,** with Stack.
+- **A fourth, biggest gallery size,** two cards per row.
+- **Flows show their version** in the Flow Library: an amber v0.x is early, v1.0 and up is settled. Flows improved in this release move up one step, Video Edit and Character Swap among them. Experimental controls carry a small amber corner.
+- **Flow previews play as short demos** of the Flow being used.
+- **Flow text boxes are taller,** and you can stretch them.
+- **A Retry button for a Flow running in several windows:** runs the current window again on a new seed while the run carries on.
+- **Video Edit keeps its colour across repeated edits** with Lovart's MTVEdit-H3 LoRA (361 MB, downloads with Video Edit).
+- **New cloud model: P-Image (Cloud),** text to picture at about $0.005 a picture on your DeepInfra key.
+- **Cosmo asks before he stops a generation,** and so do connected agents.
+- **Cosmo knows which cards you picked** when you say "these".
+- **Cosmo keeps track of what you are making:** he shows a prompt when asked, waits for your go on a change, and queues "then do X" straight away.
+- **See how long your trim is,** at the centre of the selection.
+- **Click a job in the queue to go to its card,** in whichever project it is.
+- **Double-click a sound slider to reset it.**
+- **Tips while you wait,** now and then during a generation. Turn them off in Settings.
+
+#### Fixes
+
+- **A busy PC at launch no longer sends the whole session to the processor** instead of your NVIDIA card.
+- **Your models stay listed on a Pod,** right after you connect and when the app updates its nodes.
+- **Raising Min RAM takes effect on Connect,** and a Flow run stays on the GPU it started on.
+- **Long Video Edits join cleanly:** no stall, no colour shift, the clip followed to its last frame, and the person kept to the end.
+- **Video Flows render at the prompt box's sizes** (1:1, 9:16, 16:9, 21:9).
+- **LTX 2.5 sand and tiled floors no longer crawl when the camera moves,** for about 15% more time.
+- **Looping clips no longer stall or click** at the loop point.
+- **Beta models finish installing, and removing a model no longer deletes beta files.** Click Install again to get back anything missing.
+- **Cosmo can crop, upscale, cut out and make depth maps again.**
+- **A Flow's run button shows the queue count again,** beside a new cube icon.
+- **Swapping a reference picture after Enhance changes the result,** and enhanced words no longer follow you to a model without Enhance.
+- **Switching between edit models stays on Edit,** and the prompt box stays when the new model takes fewer pictures.
+- **The video player shows the frame its counter names.**
+- **Space in Compare plays only the clips you compare,** and Compare turns off with the same button.
+- **Hotkeys work after you click the seek bar or a slider.**
+- **The Duration slider no longer snaps back on a Pod.**
+- **Gallery sizes hold steady** at any window size, and big cards play the full-quality video.
+- **A running video keeps its moving preview** after you look away.
+- **Projects on a sleeping disk stay on the list,** and late ones turn up on their own.
+- **On your phone,** messages to Cosmo show on the PC at once, and clips loop and fit whole on screen.
+- **H3 Video Upscale keeps every frame** and handles longer clips.
+- **Length limits also learn from out-of-memory upscales and engine crashes,** shown in whole seconds.
+- **A square crop stays square** with Divisible by on.
+- **Masked Edit works with a mask pasted from another version.**
+- **Nano Banana edits in a Flow come back unstretched.**
+- **Chroma Hyper's Detail pass is gentler.**
+- **Kandinsky upscale shows its progress,** and a Flow's card shows the whole run's time.
+- **A Flow that first fixes a clip's frame rate no longer says it finished before it started.**
+- **Card files show their picture** in Explorer.
+- **An empty DeepInfra balance stops the cloud queue** with one short note, instead of an error for every run.
+- **The video benchmark no longer hangs** on a clip too big for your graphics card.
+- **Reusing a Flow card made on another tier names both tiers,** and the H3 Low text matches its Turbo switch.
+- **Without a DeepInfra key, Cosmo says the key is missing** instead of switching models, and his H3 prompts no longer end on negatives.
 ## Cubric Studio v2.2.14 (2026-12-06)
 
 ### Changelog
