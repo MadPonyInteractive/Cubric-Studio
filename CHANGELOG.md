@@ -2,6 +2,93 @@
 
 Every Cubric Studio release, newest first.
 
+## Cubric Studio v2.3.0 (2026-12-21)
+
+### Changelog
+
+The prompt moves into a sidebar, ten Flows reach everyone (Talking Head, WAN Animate 2, Lip Sync, Keyframes to Video, Video Cut-out, SDR to HDR, Video Detailer, Portrait Detailer, Relight and Angles), your own AI agent can run Cosmo, and MiniMax H3 lets you pick how a video is upscaled.
+
+#### Important
+
+- **The prompt moves into a sidebar on the right.** Cosmo, Prompt and Queue tabs sit at the top (F1, F2, F3), F4 folds it away, and model, mode and settings sit under the prompt.
+- **Extend is now a mode in the prompt box** on every MiniMax H3 model and on LTX 2.3 and 2.5: stage a video, pick Extend, and the new seconds land as the card's next version. The Extend Video Flow leaves the Flow Library; old cards and routines run the new mode.
+- **MiniMax H3 lets you pick how a video is upscaled: None, Medium or High,** under Ratio and Quality. None draws once at your size, the cleanest but the most memory, up to 1080p; High, the default, needs the least. The Preview switch is gone.
+- **Upscaling moves to the Upscale Video Flow,** which now goes to 4K on MiniMax H3. The local Upscale mode leaves the prompt box; Cloud LTX Upscale stays.
+- **Video Edit draws in one pass at the size you pick,** so long clips join cleanly, with a Window length slider. It no longer offers 2K or 4K: take the result to Upscale Video.
+- **MiniMax H3 lengths land where picture and sound line up:** 1.6, 3.75, 5.9, 8, 10.1 seconds and on up.
+
+#### What's new
+
+- **Talking Head: make a picture say a recording.** Drop a picture of a person and a voice recording and the lips follow the voice, on LTX 2.5 or MiniMax H3. Say what they do, and let the camera move if you like.
+- **WAN Animate 2: make the person in a picture perform a filmed clip,** body, hands and face, with the clip's own sound.
+- **Lip Sync: make someone in a clip say new words, in their own voice.** Type the line and only the mouth and jaw are re-made. Runs on LTX 2.5.
+- **Keyframes to Video: animate up to 8 pictures in order** on MiniMax H3, the clip landing on each picture at its time. Frame each picture, keep a face with reference pictures, or right-click a stack and pick Animate in Keyframes.
+- **Video Cut-out: lift the subject out of a video** onto a transparent background, loose hair included, with a ProRes 4444 export for editors. Person only keeps just the people.
+- **SDR to HDR: turn a normal video into HDR,** up to 2K, with EXR and LOG files for grading.
+- **Video Detailer: sharpen one face, hand or thing in a clip.** Click it, press Track, and only that part is re-drawn, where it shows.
+- **Portrait Detailer: real skin on the people in a picture,** with Qwen Image 2.1 on your computer or Nano Banana in the cloud, and sliders to tune the result before you save it.
+- **Relight: give a video a new light** from eight looks, hard sun to golden hour. Made for outdoor footage.
+- **Angles: the same person or animal from every side,** as one stack in turn order. A view facing the wrong way gets a mark.
+- **Extend on LTX 2.5, and at 1080p.** Extend's seconds sit under the prompt and stop at what your computer can hold, and your words run as typed unless you press Enhance.
+- **Upscale Video brings back an H3 card's prompt and reference pictures,** and adds a Singularity H3 Low option.
+- **Upscale Video can work one shot at a time (Experimental):** switch on Use Cuts on a MiniMax H3 option.
+- **Video Edit keeps your clip's cuts,** running shot by shot, and swaps far-away faces too.
+- **Watch each piece of a long video Flow as it is made, and redo the one that went wrong.** Accept and clean up keeps the film and deletes the pieces.
+- **A new look for a Flow's first and last step:** settings and Generate in a panel on the left, your picture filling the rest. Cosmo and the Queue stay beside it.
+- **A new Directory for models and Flows,** as a list or a gallery, with guides and previews beside each.
+- **Prompt library.** Save a prompt as a card with a title, note, tags and a picture or GIF, from the prompt box or a card's right-click menu.
+- **LoRA library.** Every LoRA you have, with your own titles, notes, trigger words, tags and pictures.
+- **Folders in the gallery.** Make one from empty space or from picked cards, drag cards in, and Alt+drag one out to Explorer.
+- **Search the gallery** by any of a card's names, in every folder, and in Choose media.
+- **A renamed or moved file keeps its card:** it shows Offline, and Relink brings it back.
+- **Your projects as pictures, with tags,** on the start screen and in All projects. Pick several to tag or delete them together.
+- **Gallery cards show more of the picture,** name and model top-left, and thin cards keep all their buttons.
+- **Picked versions get their buttons in the Tools tab:** Compare, Combine, Download and more.
+- **Combine videos one after another or side by side,** and play the result before you commit.
+- **A Gate, a compressor and a limiter in the Audio tool,** heard on the clip as it plays.
+- **Sound cards get their own workspace** to trim and set the volume: double-click one.
+- **Extract audio or a voice** from a card's right-click menu, as a new audio card.
+- **Describe a video:** right-click a video card for one prompt per shot, with what the camera does.
+- **Advanced mode:** run a local model on your own checkpoint (or a GGUF for Klein, Chroma and Qwen Edit) and set its steps, CFG, sampler and scheduler.
+- **H3 Reference and Singularity H3 run Turbo on Turbo Fusion:** less tearing and better mouths. A 0.82 GB download; the Models library's Update button fetches it.
+- **Use your own AI agent as Cosmo.** Claude Code, Codex, OpenCode or Antigravity runs Cosmo's chat on your own plan, with a ring that shows how full the chat is.
+- **The app installs your agent for you** from its tile in Remote, with no terminal, then opens its sign-in. Claude Code needs a paid Claude plan.
+- **Nano Banana 3 on your Google plan.** With Antigravity connected and signed in, Nano Banana runs on your own Google plan, with no DeepInfra key. Prefer DeepInfra? Pick it in Settings > Agents.
+- **Cosmo has a crew:** Prism looks, Reel watches, Vinyl listens and Lingo writes prompts, each shown in the queue.
+- **Cosmo remembers you across projects,** filed by topic, and in Ask mode asks before he keeps a note. Type / in his chat for /organise-memory.
+- **Your other AI apps share Cosmo's memory,** and can hear a clip, measure its sound and split a video into shots.
+- **Cosmo knows your folders,** and files cards only when you ask.
+- **Working as:** each person on one PC keeps their own agent notes and skills, switched at the top of Remote.
+- **Switch Cosmo's brain from your phone,** in the companion's Settings.
+- **Rest the mouse on a reference picture to see it bigger.**
+- **Every slider moves with the mouse wheel.**
+- **Hovering a notification pauses it.**
+- **A checkerboard behind transparent pixels** in the viewers and previews.
+- **Tips have their own Cosmo picture,** and come back at most every 30 minutes.
+
+#### Fixes
+
+- **Extending a video on MiniMax H3 no longer jumps where the new part starts:** it adds the nearest length that joins cleanly, and Duration shows it.
+- **Video Edit windows meet without a jump** in brightness or motion.
+- **4K videos no longer run out of memory** in Upscale Video, Extend and Video Cut-out.
+- **Long Video Edits and upscales use less memory** while they are saved.
+- **A second run on a stuttering clip uses its smoothed version too.**
+- **Stepping a video Compare frame by frame shows every frame.**
+- **A card dragged into the prompt box follows the version it shows,** so a second Extend extends the newest clip.
+- **A card being extended shows its mascot** while the model loads.
+- **Extend's files are named extend_001;** files you already have keep their names.
+- **Cosmo and his crew switch to a backup model when a DeepInfra model stalls,** and say so.
+- **Stems keeps the last stem you leave on lit.**
+- **Upscale's Clip type reads Clean or Damaged.**
+- **Loop's hint no longer suggests it works only at 6 seconds.**
+
+#### Breaking Changes
+
+None
+
+#### ComfyUI Engine
+
+ComfyUI version unchanged. The Steppe node joins the engine for MiniMax H3 upscaling.
 ## Cubric Studio v2.2.15 (2026-12-16)
 
 ### Changelog
