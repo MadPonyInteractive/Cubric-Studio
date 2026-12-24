@@ -2,6 +2,54 @@
 
 Every Cubric Studio release, newest first.
 
+## Cubric Studio v2.3.1 (2026-12-24)
+
+### Changelog
+
+Whole stacks run through a Flow, clearer speech from MiniMax H3 Turbo, a speed button in the video player, and upscales that are faster and keep every frame.
+
+#### Important
+
+- **The licence has changed, so the app asks you to accept it once more.** It now carries a warning about flashing images, and it says 2 computers per key, the limit already in place since November.
+- **The LTX Video upscaler leaves the History Upscale menu.** The Upscale Video Flow does the same job on the same model, with a choice of size and LoRAs.
+
+#### What's new
+
+- **Load a whole stack into a Flow.** Upscale Video, SDR to HDR, Relight, Video Cut-out and Portrait Detailer run every clip or picture in it, one after another, and your PC stays awake until the last one.
+- **MiniMax H3 Turbo says words more clearly,** with a better picture and a little less waiting. Press Update on MiniMax H3 in the Models library to get it (0.31 GB).
+- **Boost sound (Experimental):** an extra pass on MiniMax H3, H3 Reference and Singularity H3 that brings out missing background sound. It can also raise noise, takes a little longer and does not run with Loop.
+- **Music or No music** in the Enhance box on MiniMax H3. No music keeps the sounds of the scene.
+- **Play any video slower or faster,** from 0.25x to 2x, with the new speed button in the player. Your file is not changed.
+- **Live preview: Moving, Still or Off,** in Settings > Display, if the flicker while something is being made bothers you.
+- **Upscale Video 1.2 is faster on MiniMax H3 and needs far less memory,** so long clips no longer fill your RAM.
+- **Upscale Video's Denoise is Auto or Manual.** Auto uses the setting we tested for the model you picked.
+- **H3 Reference reads your reference pictures once.** Change the prompt and the next generation starts much sooner, using up to about 6 GB of RAM while H3 stays loaded.
+- **Model Settings uses the whole window,** with room for long LoRA names.
+- **Reuse on a Flow card opens the Flow at its last step,** with the result on show and Generate beside it.
+
+#### Fixes
+
+- **Generating again after Stop starts much sooner:** the model stays ready instead of loading from the start.
+- **Clips keep their last frames and sound** in Upscale Video on LTX, Add Foley 1.1 and Lip Sync 0.3 on LTX 2.5.
+- **Talking Head 1.2 on LTX 2.5 says your recording to the end,** without clipping the last word.
+- **Enhance on MiniMax H3 knows what your start and end frames show,** so it stays in your scene.
+- **Reusing or reopening Upscale Video no longer raises Denoise by itself,** which changed faces a little more each time.
+- **Upscale Video on MiniMax H3 shows its progress** during the first minutes.
+- **Upscale Video asks for its 0.5 GB extra file only on MiniMax H3,** not on LTX.
+- **Upscale Video goes by its own name** in the queue and in new file names.
+- **H3 Reference Low loads all of Turbo.** Part of it was left out before.
+- **Two videos in Compare stay together** while your graphics card is busy.
+- **A download damaged by a crash or power cut starts again by itself** instead of stopping with an error.
+- **Ask Cosmo for "another one" and you get a new picture,** not a change to the last one.
+- **Cosmo's crew and Enhance turn down fewer adult requests.** The child-safety check is unchanged.
+
+#### Breaking Changes
+
+None
+
+#### ComfyUI Engine
+
+ComfyUI version unchanged.
 ## Cubric Studio v2.3.0 (2026-12-21)
 
 ### Changelog
