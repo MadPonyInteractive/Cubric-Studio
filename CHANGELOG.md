@@ -2,6 +2,63 @@
 
 Every Cubric Studio release, newest first.
 
+## Cubric Studio v2.3.2 (2026-12-28)
+
+### Changelog
+
+A new Flow that swaps a whole person in a picture, cars and bikes in Angles, longer Talking Head clips, your own names on versions and files, and new Windows installs that finish again.
+
+#### Important
+
+- **Head Swap is marked Legacy.** Character Swap, set to Head only, will replace it in a later version. Until then you have both, and Head Swap works as before.
+
+#### What's new
+
+- **New Flow, Character Swap 0.2: put a different person into a picture,** in the same pose, framing and light. Change the whole person, keep the original clothes, or swap the head only. Pictures made with Qwen-Image 2.1 are for non-commercial use.
+- **Character Swap also runs on Nano Banana 2 and Pro,** or on your own Google plan through Antigravity. It still needs the Qwen-Image 2.1 text encoder on your computer.
+- **Angles 0.2 turns cars and motorbikes too,** keeping the paint and lettering. Pick P-H3 Image or Nano Banana 3, and make a wrong view again from the grid.
+- **Talking Head 1.3 on LTX 2.5 makes longer recordings in one clip,** up to 30 seconds if your computer can hold it.
+- **MiniMax H3 is quicker, with less tearing in fast movement,** with Turbo on and Upscale on High. Skin can look slightly harsher.
+- **Name each version in History:** right-click it and pick Rename. Downloads are saved under the names you gave.
+- **Files you bring in keep their own name** instead of becoming imported_001.
+- **Turn a sound version into its own card:** right-click it in the Audio workspace and pick Add to gallery.
+- **A volume slider in Choose media** when it lists sounds.
+- **Cosmo asks about your story first** when you want a short film and something important is still open, with ideas to pick from.
+- **A Copy button on the prompts Cosmo gives you,** on the phone too.
+- **Cosmo on your own agent offers choices as buttons,** and a finished picture or video in the chat says Done.
+- **A local Ollama model gets more room on your graphics card.** Cubric Studio moves its own models out of the way first, and never touches a running generation.
+- **Nano Banana on your Google plan tries again by itself** when Google is too busy.
+- **A Flow with nothing of its own to uninstall names the model it uses.** Click the name to go to that model.
+
+#### Fixes
+
+- **A new install on Windows finishes again.** 2.3.1 stopped with "Install failed" right after the engine download.
+- **Video Edit 0.3, Swap the person:** short clips stay in time with their sound, and only the person you name changes.
+- **Video Edit 0.3, Change the background:** clips with cuts get the new place in the whole picture.
+- **Video Edit looks at the part of the clip you kept,** and at each shot on its own.
+- **Portrait Detailer 0.2 no longer leaves a pale second outline** beside a standing person.
+- **DramaBox asks for a voice clip of at least 8 seconds,** because a shorter one could come out in someone else's voice.
+- **DramaBox clips start on the first sound,** without the silence before the line.
+- **Cosmo does what you ask the first time.** "Try that again" simply runs, and he never asks twice for the same yes.
+- **Cosmo no longer gets stuck over LoRA trigger words** or repeats the same line over and over.
+- **Cosmo on your own agent connects every time,** and knows when a generation has failed instead of saying it is still rendering.
+- **Cosmo tells you what he saved** instead of answering that there was nothing worth keeping.
+- **Cosmo's chat opens on the latest message.**
+- **Cosmo's crew: a finished job no longer says cancelled.**
+- **The phone's Queue no longer shows a job running for ever** after its window closed.
+- **A Flow's window no longer flickers or goes blank** when you zoom a very large result.
+- **Short text boxes in Flows are full height again.**
+- **Right-click menus stay on screen** in a small window.
+- **Escape cancels a rename** instead of saving it.
+- **A new project's first video always plays.**
+
+#### Breaking Changes
+
+None
+
+#### ComfyUI Engine
+
+ComfyUI version unchanged.
 ## Cubric Studio v2.3.1 (2026-12-24)
 
 ### Changelog
