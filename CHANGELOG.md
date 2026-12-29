@@ -2,6 +2,29 @@
 
 Every Cubric Studio release, newest first.
 
+## Cubric Studio v2.3.3 (2026-12-29)
+
+### Changelog
+
+Lip Sync works again, plus fixes for Video Edit, Inpaint and Cosmo.
+
+#### Fixes
+
+- **Lip Sync works again.** The "What they say" box was missing since 2.3.0, so you could not type the words or generate.
+- **Video Edit 0.4, Swap the person:** in clips with cuts, people you don't name stay as filmed. Name the person by place or looks, like "the person on the right". In a long shot made in several parts, the others can still change.
+- **Video Edit 0.4, Swap the person:** the new person is much less likely to come out too small.
+- **Removing something from a big photo with FLUX.2 Klein 9B** no longer leaves part of it behind.
+- **Updates and downloads no longer stop at "certificate has expired"** because of an old certificate on your PC.
+- **Cosmo uses the gallery folder you already made** instead of making a second one with the same name.
+- **Cosmo no longer ignores you when you are fed up with him.** He says sorry, then gets on with the fix.
+
+#### Breaking Changes
+
+None
+
+#### ComfyUI Engine
+
+ComfyUI version unchanged.
 ## Cubric Studio v2.3.2 (2026-12-28)
 
 ### Changelog
