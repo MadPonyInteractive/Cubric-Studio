@@ -1,13 +1,18 @@
 > [!IMPORTANT]
-> **Cubric Studio is now a paid app, and this repository is no longer maintained.**
+> **This is the legacy edition of Cubric Studio: version 2.1.4, from 1 November 2026. It is not maintained.**
 >
-> From version 2.2 (released 1 November 2026) Cubric Studio is closed source and sold on
-> [**Gumroad**](https://mad-pony-interactive.gumroad.com/l/ubqygr): one payment, every 2.x update, one licence key for up to 3 computers.
-> [Why it went paid](https://cubric.studio/paid/).
+> **2.1.4 is not what Cubric Studio is today.** Every update since then has gone to the current
+> app only: new Flows and models, a new interface, a Windows installer and many fixes. Judging
+> Cubric Studio by 2.1.4 is judging an old version. [See what changed](#legacy-214-vs-cubric-studio-today).
 >
-> The code in this repository stops at **2.1.4**, the last free and open-source version. It stays
-> available under AGPL-3.0 from [Releases](https://github.com/MadPonyInteractive/Cubric-Studio/releases/tag/v2.1.4), but it gets no more updates, fixes or support.
-> If something doesn't work in 2.1, update to the paid version.
+> - **See the current app:** the [website](https://cubric.studio) shows what it makes, and the
+>   [documentation](https://docs.cubric.studio) walks through every Flow with an example.
+> - **Buy the current app:** on [Gumroad](https://mad-pony-interactive.gumroad.com/l/ubqygr). One payment,
+>   every 2.x update, one licence key for up to 3 computers. Check the
+>   [requirements](https://cubric.studio/requirements/) first. [Why it's paid](https://cubric.studio/paid/).
+> - **Keep using 2.1.4:** it stays free under AGPL-3.0 on
+>   [Releases](https://github.com/MadPonyInteractive/Cubric-Studio/releases/tag/v2.1.4), with no more
+>   updates, fixes or support. If something doesn't work in 2.1.4, update to the current version.
 
 > [!NOTE]
 > This repository was formerly **Cubric-Vision** (`MadPonyInteractive/Cubric-Vision`). Cubric Vision
@@ -16,19 +21,21 @@
 
 <div align="center">
 
-# Cubric Studio
+# Cubric Studio 2.1.4 (legacy edition)
 
 **ComfyUI's engine without the engine room. AI images, video and sound, made easy.**
 
+This repository holds the last free version. The current Cubric Studio lives at [cubric.studio](https://cubric.studio).
+
 [![Latest version](https://img.shields.io/badge/latest-v2.3.3-e84a8a)](CHANGELOG.md)
-[![This repo: not maintained](https://img.shields.io/badge/this%20repo-not%20maintained-lightgrey)](https://cubric.studio/paid/)
+[![This repo: legacy 2.1.4, not maintained](https://img.shields.io/badge/this%20repo-legacy%202.1.4%2C%20not%20maintained-lightgrey)](#legacy-214-vs-cubric-studio-today)
 [![Buy on Gumroad](https://img.shields.io/badge/Gumroad-buy%20Cubric%20Studio-FF90E8?logo=gumroad&logoColor=black)](https://mad-pony-interactive.gumroad.com/l/ubqygr)
 [![2.1 code: AGPL-3.0](https://img.shields.io/badge/2.1%20code-AGPL--3.0-blue)](LICENSE)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-555)](https://github.com/MadPonyInteractive/Cubric-Studio/releases/latest)
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/WX7tDFSVmY)
 [![Roadmap](https://img.shields.io/badge/Roadmap-Trello-0079BF?logo=trello&logoColor=white)](https://trello.com/b/wg1r5aYz/cubric-vision)
 
-[Website](https://cubric.studio) · [Buy Cubric Studio](https://mad-pony-interactive.gumroad.com/l/ubqygr) · [Why it's paid](https://cubric.studio/paid/) · [Documentation](https://docs.cubric.studio) · [Free 2.1.4 (unmaintained)](https://github.com/MadPonyInteractive/Cubric-Studio/releases/tag/v2.1.4) · [Discord](https://discord.gg/WX7tDFSVmY) · [Roadmap](https://trello.com/b/wg1r5aYz/cubric-vision)
+[Website](https://cubric.studio) · [Documentation](https://docs.cubric.studio) · [Requirements](https://cubric.studio/requirements/) · [Buy Cubric Studio](https://mad-pony-interactive.gumroad.com/l/ubqygr) · [Why it's paid](https://cubric.studio/paid/) · [Legacy 2.1.4 (free, unmaintained)](https://github.com/MadPonyInteractive/Cubric-Studio/releases/tag/v2.1.4) · [Discord](https://discord.gg/WX7tDFSVmY) · [Roadmap](https://trello.com/b/wg1r5aYz/cubric-vision)
 
 <!-- latest-version -->Latest version: <b>v2.3.3</b> (2026-12-29, on Gumroad) - see what changed in the <a href="CHANGELOG.md">changelog</a>.<!-- /latest-version -->
 
@@ -47,14 +54,45 @@ Made by [Mad Pony Interactive](https://madponyinteractive.com). One payment, no
 subscription. Local generation costs nothing; cloud models and rented GPUs are
 optional and billed to your own account.
 
-![Cubric Studio landing page with the five mascots and recent projects](.github/readme/landing.webp)
+## Legacy 2.1.4 vs Cubric Studio today
 
-## What it does
+The current version is listed in the badge above. Everything in this table comes from the
+[changelog](CHANGELOG.md), with the version each change arrived in.
+
+| | Legacy 2.1.4 (this repository) | Cubric Studio today |
+| --- | --- | --- |
+| **Price and licence** | Free, AGPL-3.0 source code | Paid, closed source. One payment, one licence key for up to 3 computers |
+| **Updates and fixes** | None since 1 November 2026 | Every 2.x update, with fixes in each one |
+| **Flows** | 17 built in | Adds Talking Head, WAN Animate 2, Lip Sync, Keyframes to Video, Video Cut-out, SDR to HDR, Video Detailer, Portrait Detailer, Relight and Angles (2.3.0), and Character Swap (2.3.2) |
+| **Video** | The 2.1 video lineup | Adds LTX 2.5 (2.2.0). Extend is a mode in the prompt box on MiniMax H3 and LTX, replacing the Extend Video Flow, and Upscale Video reaches 4K on MiniMax H3 (2.3.0) |
+| **Images** | The 2.1 image lineup | Adds P-H3 Image (2.2.4) and P-Image (Cloud) (2.2.15) |
+| **Interface** | The 2.1 interface | Prompt in a sidebar with Cosmo, Prompt and Queue tabs; a Directory for models and Flows; prompt and LoRA libraries; folders and search in the gallery (2.3.0). Ctrl+Z takes away a bad generation (2.2.11) |
+| **Sound** | Sound generation and audio Flows | Sound cards get their own workspace to trim and set the volume (2.3.0) |
+| **Install on Windows** | Portable zip | Signed installer with Start menu shortcuts, and updates that show their progress (2.2.0) |
+| **When something breaks** | No support | Error reports go straight to us, privately (2.2.0), and fixes ship in updates |
+
+The screenshots and feature lists below describe **2.1.4**. Much of it carries on in the current
+app, but some of it has changed. For the current app, read the
+[documentation](https://docs.cubric.studio).
+
+### Before you buy
+
+- **See it working:** the [website](https://cubric.studio) shows finished images and video, and
+  each [Flow's documentation page](https://docs.cubric.studio/flows/) shows an example.
+- **Check your computer:** [requirements](https://cubric.studio/requirements/) lists the supported
+  graphics cards. If your card is on the supported list, your computer meets the requirements
+  and Cubric Studio will not run, you get a refund within 14 days. Tell us first and we will try
+  to fix it.
+- **Ask first:** questions are welcome on [Discord](https://discord.gg/WX7tDFSVmY).
+
+![Cubric Studio 2.1.4 landing page with the five mascots and recent projects](.github/readme/landing.webp)
+
+## What 2.1.4 does
 
 - **Image generation**: a curated lineup of the best open-source image models,
   from fast photographic generators to instruction editors that change only what
   you ask. Each ships with a tuned workflow, so you get strong results without
-  parameter fiddling. Every release adds the latest models.
+  parameter fiddling. New models now arrive only in the current version.
 - **Video generation**: text-to-video, image-to-video and reference-to-video in
   stages. Preview first, then take the shot further only when it's worth the
   render time. The lineup includes models that generate with sound.
@@ -105,7 +143,7 @@ optional and billed to your own account.
 
 A Flow is a whole job in one place: it asks for what it needs a step at a time,
 installs its own models and hands you a finished result. Open the Flow Library
-with the **Flows** button or TAB. Seventeen come with the app:
+with the **Flows** button or TAB. Seventeen come with 2.1.4 (the current version has more, [see above](#legacy-214-vs-cubric-studio-today)):
 
 - **Image**: Draw It In, Scribble, Character Sheet, Character Sheet from Images,
   Character Sheet Editor, Outpaint, Make Seamless, Object Stamp and 360 Panorama.
@@ -152,11 +190,14 @@ https://github.com/user-attachments/assets/dd4c46e8-6941-49a2-b279-949fa1815aae
 
 ## Download and install
 
-Buy Cubric Studio on [**Gumroad**](https://mad-pony-interactive.gumroad.com/l/ubqygr) and download the portable build for
-your platform from there. The free builds up to 2.1.4 stay on
-[GitHub Releases](https://github.com/MadPonyInteractive/Cubric-Studio/releases/tag/v2.1.4), but they are no longer updated or supported.
-There is no installer: extract and launch. On first run the app sets up its
-ComfyUI engine and asks where to store models.
+**Current version:** buy Cubric Studio on [**Gumroad**](https://mad-pony-interactive.gumroad.com/l/ubqygr)
+and download it from there. The [installation guide](https://docs.cubric.studio/installation/)
+covers it, including the Windows installer and moving over from a free version.
+
+**Legacy 2.1.4:** the free builds stay on
+[GitHub Releases](https://github.com/MadPonyInteractive/Cubric-Studio/releases/tag/v2.1.4), but they are
+no longer updated or supported. The steps below are for 2.1.4. There is no installer: extract
+and launch. On first run the app sets up its ComfyUI engine and asks where to store models.
 
 **Windows:** extract the zip and run **`CubricStudio.exe`**. Since 2.1.2 every
 program in the Windows download is signed by Mad Pony Interactive, so Smart App
@@ -177,9 +218,6 @@ in Terminal, let the download finish, then press **Retry**.
 
 **Linux:** extract the tarball and run **`./start.sh`**. Engine setup needs
 `git`; the installer will offer to install it if it's missing.
-
-Step-by-step instructions are in the
-[installation guide](https://docs.cubric.studio/installation/).
 
 ### What you'll need
 
