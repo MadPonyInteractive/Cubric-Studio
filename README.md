@@ -61,7 +61,7 @@ The current version is listed in the badge above. Everything in this table comes
 
 | | Legacy 2.1.4 (this repository) | Cubric Studio today |
 | --- | --- | --- |
-| **Price and licence** | Free, AGPL-3.0 source code | Paid, closed source. One payment, one licence key for up to 3 computers |
+| **Price and licence** | Free, AGPL-3.0 source code | Paid, closed source. One payment, one licence key for up to 2 computers |
 | **Updates and fixes** | None since 1 November 2026 | Every 2.x update, with fixes in each one |
 | **Flows** | 17 built in | Adds Talking Head, WAN Animate 2, Lip Sync, Keyframes to Video, Video Cut-out, SDR to HDR, Video Detailer, Portrait Detailer, Relight and Angles (2.3.0), and Character Swap (2.3.2) |
 | **Video** | The 2.1 video lineup | Adds LTX 2.5 (2.2.0). Extend is a mode in the prompt box on MiniMax H3 and LTX, replacing the Extend Video Flow, and Upscale Video reaches 4K on MiniMax H3 (2.3.0) |
