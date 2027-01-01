@@ -8,7 +8,7 @@
 > - **See the current app:** the [website](https://cubric.studio) shows what it makes, and the
 >   [documentation](https://docs.cubric.studio) walks through every Flow with an example.
 > - **Buy the current app:** on [Gumroad](https://mad-pony-interactive.gumroad.com/l/ubqygr). One payment,
->   every 2.x update, one licence key for up to 3 computers. Check the
+>   every 2.x update, one licence key for up to 2 computers. Check the
 >   [requirements](https://cubric.studio/requirements/) first. [Why it's paid](https://cubric.studio/paid/).
 > - **Keep using 2.1.4:** it stays free under AGPL-3.0 on
 >   [Releases](https://github.com/MadPonyInteractive/Cubric-Studio/releases/tag/v2.1.4), with no more
